@@ -16,6 +16,8 @@ import pathlib
 import re
 import sys
 
+import utils.transport
+import utils.session
 HEADER_RE = re.compile(
     r"if \(typeof window !== \"undefined\"\) \{.*?\n\}\n",
     re.DOTALL,
